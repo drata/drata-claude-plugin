@@ -1,3 +1,7 @@
+## What changed in 3.9.0
+
+Updated distribution metadata. The skills and commands did not change.
+
 ## What changed in 3.8.15
 
 Added the `repository` and `license` fields to `plugin.json`. Both are "highly recommended" by Anthropic's plugin-directory guidelines, so the automated review sees them explicitly. Metadata only — no behavior change.
@@ -30,8 +34,7 @@ have reopened findings two reviewers already signed off:
   classes. The 3.8.7 wording ("one identical full copy") would have had a restyle drop
   nine skills' load-bearing extension rules.
 
-Version set to 3.8.12 rather than 3.8.7 so the two 3.8.x lineages cannot collide: the
-version is the promotion identity — branch name, public PR title, and install cache key.
+Version set to 3.8.12 rather than 3.8.7 to distinguish this content from the earlier 3.8.x release.
 
 # Drata GRC Assistant
 
